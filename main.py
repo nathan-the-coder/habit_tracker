@@ -1,6 +1,7 @@
 import customtkinter as ctk
 import tkinter as tk
 from datetime import datetime
+from modals import AddHabitDialog
 
 class HabitTrackerApp(ctk.CTk):
     def __init__(self):
@@ -53,8 +54,7 @@ class HabitTrackerApp(ctk.CTk):
         self.streak_label.pack(pady=10)
     
     def add_habit(self):
-        # Placeholder for adding new habit
-        print("Add habit functionality will be implemented here")
+        AddHabitDialog(self, title="Add a New Habit")
 
 if __name__ == "__main__":
     app = HabitTrackerApp()
